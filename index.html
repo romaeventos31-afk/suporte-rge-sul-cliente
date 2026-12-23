@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RGE Sul - Atendimento ao cliente. 2ª via de fatura, religação, negociação de dívidas e suporte via WhatsApp." />
+  <meta name="theme-color" content="#0A3D91" />
+  <title>RGE Sul | Atendimento ao Cliente</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="RGE Sul - Página inicial">
+        <span class="logo__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#FFC107" stroke="#FFC107"/>
+          </svg>
+        </span>
+        <span class="logo__text">
+          <strong>RGE</strong> <span>Sul</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#duvidas" class="nav__link">Dúvidas</a></li>
+          <li>
+            <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Preciso%20de%20atendimento%20RGE%20Sul."
+               target="_blank" rel="noopener"
+               class="nav__cta">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <main role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+
+        <!-- Logo grande de boas-vindas -->
+        <div class="hero__logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#FFC107" stroke="#FFC107"/>
+          </svg>
+        </div>
+
+        <span class="hero__badge">⚡ Atendimento 100% digital</span>
+
+        <h1 id="hero-title" class="hero__title">
+          Bem-vindo à <span class="hero__highlight">RGE Sul</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Resolva tudo sobre sua conta de energia pelo WhatsApp.
+          Rápido, seguro e sem filas.
+        </p>
+
+        <div class="hero__actions">
+          <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21"
+             target="_blank" rel="noopener"
+             class="btn btn--whatsapp btn--lg">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+            Atendimento pelo WhatsApp
+          </a>
+        </div>
+
+        <!-- Indicadores -->
+        <ul class="hero__stats" aria-label="Nossos números">
+          <li><strong>24h</strong><span>Atendimento</span></li>
+          <li><strong>+50mil</strong><span>Clientes</span></li>
+          <li><strong>4.9★</strong><span>Satisfação</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section class="servicos" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-head__tag">Nossos serviços</span>
+          <h2 id="servicos-title" class="section-head__title">Como podemos te ajudar hoje?</h2>
+          <p class="section-head__desc">Escolha o serviço desejado e fale agora com um especialista pelo WhatsApp.</p>
+        </header>
+
+        <div class="services-grid">
+
+          <!-- 2ª via de fatura -->
+          <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21%0A%0A%F0%9F%93%84%20Servi%C3%A7o%3A%202%C2%AA%20via%20de%20fatura"
+             target="_blank" rel="noopener" class="service-card service-card--blue">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <line x1="10" y1="9" x2="8" y2="9"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">2ª via de fatura</h3>
+            <p class="service-card__desc">Receba sua fatura em segundos pelo WhatsApp.</p>
+            <span class="service-card__cta">
+              Solicitar agora
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </span>
+          </a>
+
+          <!-- Religação -->
+          <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21%0A%0A%E2%9A%A1%20Servi%C3%A7o%3A%20Religa%C3%A7%C3%A3o%20de%20energia"
+             target="_blank" rel="noopener" class="service-card service-card--orange">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18.36 6.64a9 9 0 1 1-12.73 0"/>
+                <line x1="12" y1="2" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Religação</h3>
+            <p class="service-card__desc">Religue sua energia de forma rápida e segura.</p>
+            <span class="service-card__cta">
+              Religar agora
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </span>
+          </a>
+
+          <!-- Negociação de dívidas -->
+          <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21%0A%0A%F0%9F%92%B0%20Servi%C3%A7o%3A%20Negocia%C3%A7%C3%A3o%20de%20d%C3%ADvidas"
+             target="_blank" rel="noopener" class="service-card service-card--green">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Negociação de dívidas</h3>
+            <p class="service-card__desc">Parcele seus débitos com condições especiais.</p>
+            <span class="service-card__cta">
+              Negociar
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </span>
+          </a>
+
+          <!-- Suporte ao Cliente -->
+          <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21%0A%0A%F0%9F%8E%A7%20Servi%C3%A7o%3A%20Suporte%20ao%20Cliente"
+             target="_blank" rel="noopener" class="service-card service-card--purple">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Suporte ao Cliente</h3>
+            <p class="service-card__desc">Fale com um especialista para resolver qualquer dúvida.</p>
+            <span class="service-card__cta">
+              Falar com suporte
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </span>
+          </a>
+
+          <!-- Serviço Digital -->
+          <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21%0A%0A%F0%9F%93%B1%20Servi%C3%A7o%3A%20Servi%C3%A7o%20Digital"
+             target="_blank" rel="noopener" class="service-card service-card--cyan">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                <line x1="12" y1="18" x2="12.01" y2="18"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Serviço Digital</h3>
+            <p class="service-card__desc">Automatize seus serviços e ganhe tempo no dia a dia.</p>
+            <span class="service-card__cta">
+              Conhecer
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </span>
+          </a>
+
+          <!-- Suporte geral (6º card, completa o grid) -->
+          <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21"
+             target="_blank" rel="noopener" class="service-card service-card--pink">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Atendimento geral</h3>
+            <p class="service-card__desc">Outros assuntos? Fale agora com a nossa equipe.</p>
+            <span class="service-card__cta">
+              Iniciar conversa
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="sobre" id="sobre" aria-labelledby="sobre-title">
+      <div class="container sobre__inner">
+        <div class="sobre__text">
+          <span class="section-head__tag">Sobre a RGE Sul</span>
+          <h2 id="sobre-title" class="section-head__title">Energia que move o seu dia</h2>
+          <p>
+            A <strong>RGE Sul</strong> atua na distribuição de energia elétrica com compromisso,
+            tecnologia e atendimento humano. Estamos presentes em dezenas de cidades
+            levando energia de qualidade para milhões de pessoas.
+          </p>
+          <p>
+            Nosso atendimento digital foi pensado para você resolver tudo pelo celular,
+            sem filas e sem burocracia. É só chamar no WhatsApp.
+          </p>
+
+          <ul class="sobre__list">
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Atendimento 24 horas por dia
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Sem filas, sem espera
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              100% seguro e sigiloso
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Especialistas reais no atendimento
+            </li>
+          </ul>
+        </div>
+
+        <div class="sobre__visual" aria-hidden="true">
+          <div class="sobre__card">
+            <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="#FFC107" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#FFC107"/>
+            </svg>
+            <p class="sobre__card-text">Energia com <strong>qualidade</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DÚVIDAS ===== -->
+    <section class="faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-head__tag">Dúvidas frequentes</span>
+          <h2 id="faq-title" class="section-head__title">Perguntas que sempre recebemos</h2>
+        </header>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>Como peço a 2ª via da minha fatura?</summary>
+            <p>Clique no card “2ª via de fatura” acima ou fale conosco pelo WhatsApp. Enviamos sua fatura em segundos.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Quanto tempo leva a religação?</summary>
+            <p>Após a confirmação do pagamento, a religação é agendada em até 24 horas úteis, conforme normas da ANEEL.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Posso negociar minha dívida parcelada?</summary>
+            <p>Sim! Temos condições especiais de parcelamento. Fale com um especialista pelo WhatsApp e simule agora.</p>
+          </details>
+          <details class="faq__item">
+            <summary>O atendimento pelo WhatsApp é seguro?</summary>
+            <p>Sim. Todos os dados são tratados com sigilo e seguem a LGPD. Só solicitamos informações estritamente necessárias.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section class="cta-final" aria-labelledby="cta-title">
+      <div class="container cta-final__inner">
+        <h2 id="cta-title">Ainda com dúvidas?</h2>
+        <p>Fale agora com um especialista RGE Sul pelo WhatsApp.</p>
+        <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21"
+           target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="logo">
+          <span class="logo__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#FFC107"/>
+            </svg>
+          </span>
+          <span class="logo__text"><strong>RGE</strong> <span>Sul</span></span>
+        </div>
+        <p>Energia com qualidade e atendimento humano.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">2ª via de fatura</a></li>
+          <li><a href="#servicos">Religação</a></li>
+          <li><a href="#servicos">Negociação de dívidas</a></li>
+          <li><a href="#servicos">Suporte ao cliente</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <ul>
+          <li>
+            <a href="https://wa.me/5519988196530" target="_blank" rel="noopener">
+              WhatsApp: (19) 98819-6530
+            </a>
+          </li>
+          <li>Atendimento: 24h</li>
+          <li>RGE Sul © Todos os direitos reservados</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="ano"></span> RGE Sul — Distribuição de Energia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5519988196530?text=Ol%C3%A1%21%20Seja%20bem-vindo%28a%29%20ao%20atendimento%20RGE%21%0A%0AAgradecemos%20pelo%20seu%20contato.%20%F0%9F%98%8A%0A%0A%E2%9A%A1%20Em%20instantes%2C%20um%20de%20nossos%20especialistas%20estar%C3%A1%20dispon%C3%ADvel%20para%20atend%C3%AA-lo%28a%29%20e%20oferecer%20todo%20o%20suporte%20necess%C3%A1rio.%0A%0A%F0%9F%99%8F%20Por%20favor%2C%20aguarde.%20Em%20breve%2C%20iniciaremos%20seu%20atendimento%21"
+     target="_blank" rel="noopener"
+     class="floating-whatsapp"
+     aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
